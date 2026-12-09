@@ -1,0 +1,22 @@
+# サイト全体の設定
+title: アプリの規約・ポリシー
+description: 開発しているアプリの利用規約・プライバシーポリシー・サポート
+lang: ja
+baseurl: /open
+url: https://nokes21.github.io
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# README と新しいアプリ用のひな形はサイトに出さない
+exclude:
+  - README.md
+  - _templates/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: doc

@@ -1,0 +1,43 @@
+<!doctype html>
+{%- assign app = site.data.apps[page.app] -%}
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title }}{% if app %} | {{ app.name }}{% endif %}{% elsif app %}{{ app.full_name }}{% else %}{{ site.title }}{% endif %}</title>
+{%- if page.draft %}
+<meta name="robots" content="noindex">
+{%- endif %}
+{%- if app %}
+<link rel="icon" href="{{ '/' | append: page.app | append: '/icon.png' | relative_url }}">
+{%- endif %}
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{%- if app.accent %}
+<style>:root{--accent:{{ app.accent }}}@media (prefers-color-scheme:dark){:root{--accent:{{ app.accent_dark | default: app.accent }}}}</style>
+{%- endif %}
+</head>
+<body>
+<main>
+{%- if app %}
+<nav>
+<a class="brand" href="{{ '/' | append: page.app | append: '/' | relative_url }}"><img src="{{ '/' | append: page.app | append: '/icon.png' | relative_url }}" alt=""><strong>{{ app.name }}</strong></a>
+{%- for d in app.docs %}
+ ・ {% if page.doc == d.slug %}<span>{{ d.title }}</span>{% else %}<a href="{{ '/' | append: page.app | append: '/' | append: d.slug | append: '.html' | relative_url }}">{{ d.title }}</a>{% endif %}
+{%- endfor %}
+</nav>
+{%- endif %}
+{%- if page.draft %}
+<p class="draft">このページは作成中です。内容は変わることがあります。</p>
+{%- endif %}
+{%- if page.title %}
+<h1>{{ page.title }}</h1>
+{%- endif %}
+{{ content }}
+<footer>
+{%- if page.enacted %}制定日: {{ page.enacted }}<br>{% endif %}
+{%- if page.updated %}最終改定日: {{ page.updated }}<br>{% endif %}
+{%- if app %}運営: {{ app.operator }}{% endif %}
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{%- assign c = site.data.apps[page.app].contact -%}
+{%- if c == nil or c == "" -%}
+<p>お問い合わせ先は準備中です。</p>
+{%- elsif c contains "@" -%}
+<p>次のメールアドレスまでご連絡ください。<br><a href="mailto:{{ c }}">{{ c }}</a></p>
+{%- else -%}
+<p>次のページからご連絡ください。<br><a href="{{ c }}">{{ c }}</a></p>
+{%- endif -%}

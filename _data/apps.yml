@@ -1,0 +1,39 @@
+# アプリの一覧。アプリを増やすときはここに1つ足して、同じ名前のフォルダを作る（README.md 参照）。
+#
+#   name        ナビに出す短い名前
+#   full_name   トップページなどに出す正式名
+#   summary     トップページに出す一言
+#   operator    運営者名（ページの下に出る）
+#   contact     お問い合わせ先。メールアドレスか URL。空なら「準備中」と出る
+#   accent      リンクの色（明るい画面）／ accent_dark は暗い画面
+#   docs        ナビに並べるページ（slug はファイル名、.md を除いたもの）
+
+petta:
+  name: Petta
+  full_name: Petta - 付箋
+  summary: ホーム画面とロック画面に貼れる、シンプルで軽い付箋アプリ（iPhone）
+  operator: Petta運営
+  contact: ""
+  accent: "#2f78c4"
+  accent_dark: "#8ec5f0"
+  docs:
+    - slug: privacy
+      title: プライバシーポリシー
+    - slug: support
+      title: サポート
+
+aimo:
+  name: AIMO
+  full_name: AIMO - AIモンスターバトル
+  summary: AIで生成したモンスターで戦う対戦ゲーム（iOS / Android）
+  operator: AIMO運営
+  contact: ""
+  accent: "#7a4fd0"
+  accent_dark: "#b79cff"
+  docs:
+    - slug: terms
+      title: 利用規約
+    - slug: privacy
+      title: プライバシーポリシー
+    - slug: support
+      title: サポート
