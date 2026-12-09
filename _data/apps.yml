@@ -24,8 +24,8 @@ petta:
 
 aimo:
   name: AIMO
-  full_name: AIMO - AIモンスターバトル
-  summary: AIで生成したモンスターで戦う対戦ゲーム（iOS / Android）
+  full_name: AIMO - AIモンスターRPG
+  summary: AIが生み出すモンスターを集めて育てて戦うRPG（iPhone）
   operator: AIMO運営
   contact: ""
   accent: "#7a4fd0"

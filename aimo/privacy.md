@@ -3,7 +3,6 @@ app: aimo
 doc: privacy
 title: プライバシーポリシー
 enacted: 2026年12月8日
-draft: true
 ---
 
 AIMO運営（以下「運営」）は、ゲーム「AIMO」（以下「本サービス」）で取り扱う利用者の情報について、次のとおり定めます。

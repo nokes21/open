@@ -2,7 +2,6 @@
 app: aimo
 doc: support
 title: サポート
-draft: true
 ---
 
 ゲーム「AIMO」のサポートページです。
