@@ -3,7 +3,6 @@ app: petta
 doc: privacy
 title: プライバシーポリシー
 enacted: 2026年12月9日
-draft: true
 ---
 
 Petta運営（以下「運営」）は、iPhoneアプリ「Petta - 付箋」（以下「本アプリ」）で取り扱う利用者の情報について、次のとおり定めます。

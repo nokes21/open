@@ -2,7 +2,6 @@
 app: petta
 doc: support
 title: サポート
-draft: true
 ---
 
 「Petta - 付箋」をお使いいただき、ありがとうございます。
