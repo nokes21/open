@@ -3,7 +3,7 @@
 開発しているアプリの利用規約・プライバシーポリシー・サポートのページ（GitHub Pages）。
 
 - トップ: https://nokes21.github.io/open/
-- Petta: https://nokes21.github.io/open/petta/privacy.html ／ support.html
+- Petta: https://nokes21.github.io/open/petta/privacy.html ／ support.html（英語版：/open/petta/en/privacy.html ／ support.html）
 - AIMO: https://nokes21.github.io/open/aimo/terms.html ／ privacy.html ／ support.html
 
 ## しくみ
@@ -42,6 +42,7 @@ GitHub Pages に組み込みの Jekyll で、Markdown を共通のレイアウ�
 | `doc` | ナビで今いるページを示すための名前（ファイル名と同じ） |
 | `title` | 見出しとタブの名前 |
 | `enacted` / `updated` | 制定日 / 最終改定日（書いたときだけ下に出る） |
+| `lang: en` | 英語のページ（ナビ・フッター・お問い合わせ欄が英語になる）。`<アプリ>/en/` に置き、`apps.yml` に `en: true` と `*_en` を書くと、ナビに「English／日本語」の切り替えが出る |
 | `draft: true` | 上に「作成中です」と出して、検索エンジンに載せない。**公開するときはこの行を消す** |
 
 お問い合わせ欄は `{% include contact.html %}` と書くと、`apps.yml` の `contact` から出る（メールアドレスなら mailto リンク、URL ならリンク、空なら「準備中」）。

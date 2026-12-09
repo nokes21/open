@@ -7,20 +7,27 @@
 #   contact     お問い合わせ先。メールアドレスか URL。空なら「準備中」と出る
 #   accent      リンクの色（明るい画面）／ accent_dark は暗い画面
 #   docs        ナビに並べるページ（slug はファイル名、.md を除いたもの）
+#   en          英語版がある（<アプリ>/en/ に同じ slug のページを置く）。*_en はその英語の文
 
 petta:
   name: Petta
   full_name: Petta - 付箋
+  full_name_en: Petta - Sticky Notes Widget
   summary: ホーム画面とロック画面に貼れる、シンプルで軽い付箋アプリ（iPhone）
+  summary_en: Simple, lightweight sticky notes for your Home Screen and Lock Screen (iPhone)
   operator: Petta運営
+  operator_en: Petta
   contact: "nokes21apps@gmail.com"
   accent: "#2f78c4"
   accent_dark: "#8ec5f0"
+  en: true
   docs:
     - slug: privacy
       title: プライバシーポリシー
+      title_en: Privacy Policy
     - slug: support
       title: サポート
+      title_en: Support
 
 aimo:
   name: AIMO
